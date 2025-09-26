@@ -1,0 +1,102 @@
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg, #e0f7fa, #fffde7);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+
+        .container {
+            background-color: #ffffffdd;
+            padding: 50px 35px;
+            border-radius: 25px;
+            box-shadow: 0 15px 40px rgba(0,0,0,0.15);
+            width: 400px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .container::before {
+            content: '';
+            position: absolute;
+            width: 150%;
+            height: 150%;
+            background: radial-gradient(circle at top left, rgba(2,136,209,0.2), transparent);
+            top: -50%;
+            left: -50%;
+            transform: rotate(30deg);
+        }
+
+        h1 {
+            color: #4CAF50;
+             margin-bottom: 25px;
+              font-size: 50px;
+        }
+
+        .icon {
+            font-size: 50px;
+            margin-bottom: 10px;
+            z-index: 1;
+            position: relative;
+        }
+
+        input[type="email"],
+        input[type="password"] {
+            width: 50%;
+            padding: 14px 18px;
+            margin: 12px 0;
+            border-radius: 15px;
+            border: 1px solid #4CAF50;
+            outline: none;
+            font-size: 16px;
+            transition: all 0.3s;
+            box-sizing: border-box;
+        }
+
+        input[type="email"]:focus,
+        input[type="password"]:focus {
+            border-color: #4CAF50;
+            box-shadow: 0 0 8px #4CAF50;
+        }
+
+        button {
+            width: 50%;
+            padding: 14px;
+            margin-top: 15px;
+            border: none;
+            border-radius: 15px;
+            background-color: #4CAF50;
+            color: white;
+            font-weight: 600;
+            font-size: 16px;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+
+        button:hover {
+            background-color: #4CAF50;
+            transform: translateY(-2px);
+        }
+
+        a {
+            display: block;
+            margin-top: 15px;
+            color: #0288d1;
+            text-decoration: none;
+            font-size: 14px;
+            transition: color 0.3s;
+        }
+
+        a:hover {
+            color: #01579b;
+        }
+
+        /* Animations légères */
+        .container, h1, .icon, input, button {
+            position: relative;
+            z-index: 1;
+        }
